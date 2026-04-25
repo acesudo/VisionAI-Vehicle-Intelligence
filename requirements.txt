@@ -1,0 +1,38 @@
+# ============================================
+# Vehicle Intelligence System - Dependencies
+# ============================================
+
+# Core ML / Detection
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+onnx>=1.14.0
+onnxruntime>=1.15.0
+
+# OCR
+easyocr>=1.7.0
+
+# Tracking
+deep-sort-realtime>=1.3.2
+
+# Image Processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+scikit-image>=0.21.0
+albumentations>=1.3.0
+
+# Database
+# SQLite is built-in, no external DB drivers needed
+
+# API & Web
+fastapi>=0.100.0
+uvicorn>=0.23.0
+python-multipart>=0.0.6
+streamlit>=1.25.0
+
+# Utilities
+pyyaml>=6.0
+tqdm>=4.65.0
+requests>=2.31.0
+python-dateutil>=2.8.2

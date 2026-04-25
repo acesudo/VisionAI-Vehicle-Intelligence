@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Weights & Large Files (Don't upload to GitHub)
+weights/*.pt
+weights/*.onnx
+datasets/
+uploads/
+results/*.sqlite
+
+# Training Logs
+runs/
+
+# Sensitive Config (Passwords)
+# config.py  <-- Optional: keep if you want template, but be careful with passwords!
+
+# OS generated files
+.DS_Store
+Thumbs.db
